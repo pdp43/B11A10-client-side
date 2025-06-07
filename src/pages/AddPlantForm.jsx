@@ -13,7 +13,7 @@ const AddPlantForm = () => {
         const newPlant = Object.fromEntries(formData.entries())
         console.log(newPlant)
 
-        fetch('http://localhost:3000/plants', {
+        fetch('https://b11-a10-server.vercel.app/plants', {
             method: "POST",
             headers: {
                 'Content-Type': 'application/json'

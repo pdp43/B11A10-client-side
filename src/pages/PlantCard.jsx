@@ -28,7 +28,7 @@ const PlantCard = () => {
     }).then((result) => {
         if (result.isConfirmed) {
 
-            fetch(`http://localhost:3000/plants/${_id}`,{
+            fetch(`https://b11-a10-server.vercel.app/plants/${_id}`,{
                 method:'DELETE'
             })
             .then(ress=>ress.json())

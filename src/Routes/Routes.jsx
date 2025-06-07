@@ -21,54 +21,54 @@ import PrivateRoute from '../provider/PrivateRoute';
 export const router = createBrowserRouter([
   {
     path: "/",
-    Component:MainLayouts,
-    errorElement:<ErrorPage></ErrorPage>,
-    children:[
-        {
-            index:true,
-            path:"/",
-            loader:()=>fetch('http://localhost:3000/plants'),
-            Component:Home,
-        },
-        {
-          path:'/allplants',
-           loader:()=>fetch('http://localhost:3000/plants'),
-          Component:AllPlantsTable,
-        },
-        {
-          path:'/addplants',
-          element:<PrivateRoute> <AddPlantForm></AddPlantForm> </PrivateRoute>
-        },
-        {
-          path:'/myplants',
-          loader:()=>fetch('http://localhost:3000/plants'),
-          element:<PrivateRoute> <PlantCard></PlantCard> </PrivateRoute>
-        },
-        {
-          path:'/myplants/:id',
-          loader:({params})=>fetch(`http://localhost:3000/plants/${params.id}`),
-          element:<PrivateRoute> <EditPlants></EditPlants></PrivateRoute>
-        },
-        {
-          path:'/plantdetails/:id',
-          loader:({params})=>fetch(`http://localhost:3000/plants/${params.id}`),
-          element:<PrivateRoute> <PlantDetailCard></PlantDetailCard></PrivateRoute>
-        }
+    Component: MainLayouts,
+    errorElement: <ErrorPage></ErrorPage>,
+    children: [
+      {
+        index: true,
+        path: "/",
+        loader: () => fetch('https://b11-a10-server.vercel.app/plants'),
+        Component: Home,
+      },
+      {
+        path: '/allplants',
+        loader: () => fetch('https://b11-a10-server.vercel.app/plants'),
+        Component: AllPlantsTable,
+      },
+      {
+        path: '/addplants',
+        element: <PrivateRoute> <AddPlantForm></AddPlantForm> </PrivateRoute>
+      },
+      {
+        path: '/myplants',
+        loader: () => fetch('https://b11-a10-server.vercel.app/plants'),
+        element: <PrivateRoute> <PlantCard></PlantCard> </PrivateRoute>
+      },
+      {
+        path: '/myplants/:id',
+        loader: ({ params }) => fetch(`https://b11-a10-server.vercel.app/plants/${params.id}`),
+        element: <PrivateRoute> <EditPlants></EditPlants></PrivateRoute>
+      },
+      {
+        path: '/plantdetails/:id',
+        loader: ({ params }) => fetch(`https://b11-a10-server.vercel.app/plants/${params.id}`),
+        element: <PrivateRoute> <PlantDetailCard></PlantDetailCard></PrivateRoute>
+      }
     ]
   },
   {
-   path: '/auth',
-    element:<AuthLayout></AuthLayout>,
+    path: '/auth',
+    element: <AuthLayout></AuthLayout>,
     children: [
       {
-        path:'/auth/login',
-        element:<Login></Login>,
+        path: '/auth/login',
+        element: <Login></Login>,
       },
       {
-        path:'/auth/register',
-        element:<Register></Register>
+        path: '/auth/register',
+        element: <Register></Register>
       },
     ]
   }
- 
+
 ]);
