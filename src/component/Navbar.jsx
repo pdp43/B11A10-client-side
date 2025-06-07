@@ -87,7 +87,7 @@ const toggleTheme = () => {
       </div>
 
      {user ? (
-          <button onClick={handleLogOut} className="btn mr-20 p-6 bg-green-900 text-[#FFFFFF] rounded-3xl text-base font-semibold">
+          <button onClick={handleLogOut} className="btn mr-20 p-6 bg-green-900 text-[#FFFFFF] rounded-3xl text-base font-semibold hover:bg-green-100">
             LogOut
           </button>
         ) : (
