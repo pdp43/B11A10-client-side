@@ -16,7 +16,7 @@ const Footer = () => {
           <a href="https://www.linkedin.com/in/proyash-das-bb667b267/" target="_blank" rel="noopener noreferrer" className="hover:text-black">
             <FaLinkedinIn className="text-xl transition-transform hover:scale-150" />
           </a>
-          <a href="https://github.com/pdp43" target="_blank" rel="noopener noreferrer" className="hover:text-gray-400">
+          <a href="https://github.com/pdp43" target="_blank" rel="noopener noreferrer" className="hover:text-black">
             <FaGithub className="text-xl transition-transform hover:scale-150" />
           </a>
         </div>
