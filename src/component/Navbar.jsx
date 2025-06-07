@@ -93,7 +93,7 @@ const toggleTheme = () => {
         ) : (
           <div className='flex flex-row'>
             <Link to='/auth/login' className="btn  p-6 text-[#FFFFFF] rounded-3xl bg-green-900 text-base font-semibold hover:bg-green-100">LogIn</Link>
-            <Link to='/auth/register' className="btn md:mr-5 lg:mr-20 p-6 text-[#FFFFFF] rounded-3xl bg-green-900 text-base font-semibold">Register</Link>
+            <Link to='/auth/register' className="btn md:mr-5 lg:mr-20 p-6 text-[#FFFFFF] rounded-3xl bg-green-900 text-base font-semibold hover:bg-green-100">Register</Link>
           </div>
         )}
     
