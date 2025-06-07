@@ -64,7 +64,7 @@ const AllPlantsTable = () => {
               <th>Action</th>
             </tr>
           </thead>
-          <tbody className="text-base-content">
+          <tbody className="text-red-400">
             {plants?.map((plant,index) => (
               <tr key={plant._id} className="hover:bg-yellow-100 ">
                 <td>{index+1}</td>
