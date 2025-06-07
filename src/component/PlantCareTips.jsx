@@ -13,7 +13,7 @@ const PlantCareTips = () => {
       description: "Position your plants based on how much sunlight they thrive in: direct, indirect, or minimal.",
     },
     {
-      icon: <FaSeedling className="text-4xl text-green-400" />,
+      icon: <FaSeedling className="text-4xl text-green-800" />,
       title: "Repot Regularly",
       description: "Give your plants a new home once a year or when they become root-bound",
     },
@@ -28,7 +28,7 @@ const PlantCareTips = () => {
         {tips.map((tip, index) => (
           <div
             key={index}
-            className="bg-green-800 text-white p-6 rounded-xl shadow-md w-full md:w-80 text-center"
+            className="bg-green-800 text-white p-6 rounded-xl shadow-md w-full md:w-80 text-center hover:bg-green-400"
           >
             <div className="mb-4 flex justify-center">{tip.icon}</div>
             <h3 className="text-xl font-semibold text-yellow-400 mb-2">{tip.title}</h3>
