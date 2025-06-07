@@ -1,6 +1,6 @@
 # 🌿 GreenLeaf - Plant Care Tracker
 
-**Live Site:** [https://your-live-site-link.com](https://your-live-site-link.com)
+**Live Site:** [https://startling-palmier-8bbc3a.netlify.app/](https://your-live-site-link.com)
 
 GreenLeaf is a mobile-responsive full-stack web application that helps plant lovers track, manage, and care for their indoor and outdoor plants. With secure authentication and an intuitive interface, users can easily log daily plant tasks like watering, fertilizing, and monitoring plant health.
 

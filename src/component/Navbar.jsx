@@ -54,7 +54,7 @@ const toggleTheme = () => {
     <div>
       {/* <img className='lg:ml-16 w-[48px]' src={logoimage} alt="logo" /> */}
     </div>
-    <Link to='/' className='font-bold text-3xl ml- p-4'>🌿Green<span className='text-orange-300'>Leaf</span></Link>
+    <Link to='/' className='font-bold text-3xl ml- p-4'>Green<span className='text-orange-300'>Leaf</span></Link>
   </div>
   <div className="navbar-center hidden lg:flex">
     <ul className="menu menu-horizontal px-1">
@@ -70,12 +70,14 @@ const toggleTheme = () => {
    <div className="navbar-end">
 
     <div>
-      <button onClick={toggleTheme} className="btn mr-3 rounded-full" data-tooltip-id="my-tooltip" data-tooltip-content={theme === 'light' ? 'dark' : 'light'}>
+      <button onClick={toggleTheme} className="md:btn mr-2 md:rounded-full" data-tooltip-id="my-tooltip" data-tooltip-content={theme === 'light' ? 'dark' : 'light'}>
   {theme === 'light' ? '🌙' : '☀️'}
 </button>
 
     </div>
 
+
+    {user?
     <div>
     <img
           className="w-10  pt-2 rounded-full mr-2"
@@ -84,16 +86,17 @@ const toggleTheme = () => {
           data-tooltip-id="my-tooltip" data-tooltip-content={user && user.displayName}
         />
         <Tooltip id="my-tooltip" />
-      </div>
+      </div> : ''
+      }
 
      {user ? (
-          <button onClick={handleLogOut} className="btn mr-20 p-6 bg-green-900 text-[#FFFFFF] rounded-3xl text-base font-semibold hover:bg-green-100 hover:text-black">
+          <button onClick={handleLogOut} className="md:btn md:p-6 md:bg-green-900 md:text-[#FFFFFF] md:rounded-3xl text-base font-semibold hover:bg-green-100 hover:text-black">
             LogOut
           </button>
         ) : (
           <div className='flex flex-row'>
-            <Link to='/auth/login' className="btn  p-6 text-[#FFFFFF] rounded-3xl bg-green-900 text-base font-semibold hover:bg-green-100 hover:text-black">LogIn</Link>
-            <Link to='/auth/register' className="btn md:mr-5 lg:mr-20 p-6 text-[#FFFFFF] rounded-3xl bg-green-900 text-base font-semibold hover:bg-green-100 hover:text-black">Register</Link>
+            <Link to='/auth/login' className="md:btn mr-2 md:p-6 md:text-[#FFFFFF] md:rounded-3xl md:bg-green-900  font-semibold hover:bg-green-100 hover:text-black">LogIn</Link>
+            <Link to='/auth/register' className="md:btn md:mr-5 lg:mr-10 md:p-6 md:text-[#FFFFFF] md:rounded-3xl md:bg-green-900  font-semibold hover:bg-green-100 hover:text-black">Register</Link>
           </div>
         )}
     
