@@ -1,4 +1,5 @@
 import React from 'react';
+import { FaEye } from "react-icons/fa";
 import { Link } from 'react-router';
 
 const NewPlants = ({data}) => {
@@ -25,7 +26,7 @@ const NewPlants = ({data}) => {
             <h3 className="text-xl font-semibold text-gray-800 mb-4">{plant.name}</h3>
             <Link to={`/plantdetails/${plant._id}`}>
             <button className="btn bg-green-700 hover:bg-green-800 text-white">
-              View Details
+             <FaEye /> View Details
             </button>
             </Link>
           </div>
